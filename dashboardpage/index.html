@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-inner">
+    <div class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34" width="34" height="34">
+        <rect width="34" height="34" rx="4" fill="#0a66c2"/>
+        <path d="M7 12h4.5v14H7V12zm2.25-6.5a2.25 2.25 0 110 4.5 2.25 2.25 0 010-4.5zM14 12h4.3v1.9h.06c.6-1.1 2.06-2.27 4.24-2.27 4.54 0 5.4 3 5.4 6.87V26h-4.5v-6.6c0-1.57-.03-3.6-2.2-3.6-2.2 0-2.53 1.72-2.53 3.49V26H14V12z" fill="white"/>
+      </svg>
+    </div>
+    <div class="search-box">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" placeholder="Search" />
+    </div>
+    <div class="nav-links">
+      <a class="nav-item active" href="#">
+        <span class="nav-icon">🏠</span>
+        Home
+      </a>
+      <a class="nav-item" href="#">
+        <span class="nav-icon">👥</span>
+        Network
+        <span class="badge">12</span>
+      </a>
+      <a class="nav-item" href="#">
+        <span class="nav-icon">💼</span>
+        Jobs
+      </a>
+      <a class="nav-item" href="#">
+        <span class="nav-icon">💬</span>
+        Messaging
+        <span class="badge">3</span>
+      </a>
+      <a class="nav-item" href="#">
+        <span class="nav-icon">🔔</span>
+        Notifications
+        <span class="badge">8</span>
+      </a>
+      <div class="nav-divider"></div>
+      <a class="nav-item" href="#">
+        <span class="nav-icon">👤</span>
+        Me ▾
+      </a>
+      <a class="nav-item" href="#">
+        <span class="nav-icon">⬛</span>
+        Work ▾
+      </a>
+      <div class="nav-divider"></div>
+      <button class="btn-premium">Try Premium</button>
+    </div>
+  </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+  <!-- LEFT SIDEBAR -->
+  <div class="left-sidebar" style="display:flex;flex-direction:column;gap:8px;">
+    <div class="card profile-card">
+      <div class="cover"></div>
+      <div class="profile-card" style="position:relative;">
+        <div class="avatar" style="position:absolute;bottom:auto;left:50%;transform:translateX(-50%);top:-36px;width:72px;height:72px;border-radius:50%;border:3px solid white;background:linear-gradient(135deg,#667eea,#764ba2);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:white;"><img src="/HML classes/Personal PortFolio/my image.png" alt="" height="75px" width="75px"></div>
+       
+        <div class="profile-info" style="padding-top:48px;" >
+          <div class="name">Mubashir Khan</div>
+          <a href="../mypro/index.html"> 
+          <div class="headline">Creative Graphic Designer | Specialized in High-End Photoshop | Learning Web and Mobile app Development at Saylani Mass IT Training (SMIT) @ Saylani Welfare 🚀</div>
+        </div>
+      </a>
+      </div>
+      <div class="profile-stats">
+        <div class="stat-row">
+          <span class="stat-label">Profile viewers</span>
+          <span class="stat-value">142</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Post impressions</span>
+          <span class="stat-value">2,847</span>
+        </div>
+        <div class="stat-row">
+          <span class="stat-label">Search appearances</span>
+          <span class="stat-value">89</span>
+        </div>
+      </div>
+      <div class="profile-extras">
+        <div class="extra-item">
+          <span class="extra-icon">🔖</span>
+          Saved items
+        </div>
+        <div class="extra-item">
+          <span class="extra-icon">👥</span>
+          My Groups
+        </div>
+        <div class="extra-item">
+          <span class="extra-icon">📅</span>
+          Events
+        </div>
+        <div class="extra-item">
+          <span class="extra-icon">📰</span>
+          Newsletters
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="padding:12px 16px;">
+      <div style="font-size:12px;color:var(--text-muted);font-weight:600;margin-bottom:8px;">Recent</div>
+      <div style="font-size:13px;display:flex;flex-direction:column;gap:6px;">
+        <div style="color:var(--text-secondary);cursor:pointer;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#191919'" onmouseout="this.style.color=''">
+          <span>🏷️</span> #ProductDesign
+        </div>
+        <div style="color:var(--text-secondary);cursor:pointer;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#191919'" onmouseout="this.style.color=''">
+          <span>🏷️</span> #UXResearch
+        </div>
+        <div style="color:var(--text-secondary);cursor:pointer;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#191919'" onmouseout="this.style.color=''">
+          <span>🏷️</span> #AIDesign
+        </div>
+        <div style="color:var(--text-secondary);cursor:pointer;display:flex;align-items:center;gap:8px;" onmouseover="this.style.color='#191919'" onmouseout="this.style.color=''">
+          <span>🏷️</span> #StartupLife
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEED -->
+  <div style="display:flex;flex-direction:column;gap:8px;">
+
+    <!-- COMPOSER -->
+    <div class="card">
+      <div class="post-composer">
+        <div class="mini-avatar"><img src="/HML classes/Personal PortFolio/my image.png" alt="" height="50px" width="50px"></div>
+        <button class="composer-btn">Start a post, try writing with AI</button>
+      </div>
+      <div class="composer-actions">
+        <button class="action-btn">
+          <span style="color:#378fe9">🖼️</span> Media
+        </button>
+        <button class="action-btn">
+          <span style="color:#5f9ea0">📅</span> Event
+        </button>
+        <button class="action-btn">
+          <span style="color:#e7a33e">✏️</span> Write article
+        </button>
+      </div>
+    </div>
+
+    <!-- SORT -->
+    <div class="feed-sort card" style="cursor:pointer;">
+      Sort by: <strong>Top</strong> ▾
+    </div>
+
+    <!-- POST 1 -->
+    <div class="card post">
+      <div class="post-header">
+        <div class="post-avatar" style="background:linear-gradient(135deg,#f093fb,#f5576c);">MR</div>
+        <div class="post-meta">
+          <div class="post-author">Maria Rodriguez</div>
+          <div class="post-tagline">Head of Design @ Stripe · ex-Airbnb</div>
+          <div class="post-time">2h · 🌐</div>
+        </div>
+        <button class="post-follow-btn">+ Follow</button>
+      </div>
+      <div class="post-content">
+        Hot take: <strong>most "AI-powered" features are just search with extra steps.</strong><br><br>
+        The real value of AI in products isn't about flashy generative outputs — it's about <em>anticipating user needs before they know they have them.</em><br><br>
+        What patterns are you seeing in your teams? Drop your thoughts below 👇<br><br>
+        <span class="hashtag">#ProductDesign</span> <span class="hashtag">#AIDesign</span> <span class="hashtag">#UX</span>
+      </div>
+      <div class="post-reactions">
+        <div style="display:flex;align-items:center;gap:4px;">
+          <div style="display:flex;">
+            <div class="reaction-icon r-like">👍</div>
+            <div class="reaction-icon r-love">❤️</div>
+            <div class="reaction-icon r-insightful">💡</div>
+          </div>
+          <span>Satya Nadella and 1,204 others</span>
+        </div>
+        <span>87 comments · 43 reposts</span>
+      </div>
+      <div class="post-actions">
+        <button class="post-action-btn">👍 Like</button>
+        <button class="post-action-btn">💬 Comment</button>
+        <button class="post-action-btn">🔁 Repost</button>
+        <button class="post-action-btn">📤 Send</button>
+      </div>
+    </div>
+
+    <!-- POST 2 (with image) -->
+    <div class="card post">
+      <div class="post-header">
+        <div class="post-avatar" style="background:linear-gradient(135deg,#4facfe,#00f2fe);">JK</div>
+        <div class="post-meta">
+          <div class="post-author">James Kim</div>
+          <div class="post-tagline">Founder & CEO @ BuildFast · YC W23</div>
+          <div class="post-time">5h · 🌐</div>
+        </div>
+        <button class="post-follow-btn">+ Follow</button>
+      </div>
+      <div class="post-content">
+        We went from 0 → $1M ARR in 8 months. Here's the exact growth playbook we used (no paid ads, no VC money, just scrappy execution):<br><br>
+        🔹 <strong>Week 1–4:</strong> Cold DMs to 500 potential users. Converted 22.<br>
+        🔹 <strong>Month 2–3:</strong> Built in public on Twitter. 14k followers, 200 signups.<br>
+        🔹 <strong>Month 4–6:</strong> Product-led growth + referral loop.<br>
+        🔹 <strong>Month 7–8:</strong> First enterprise deal sealed it.
+      </div>
+      <div class="post-image">📈</div>
+      <div class="post-reactions" style="margin-top:0">
+        <div style="display:flex;align-items:center;gap:4px;">
+          <div style="display:flex;">
+            <div class="reaction-icon r-like">👍</div>
+            <div class="reaction-icon r-insightful">💡</div>
+          </div>
+          <span>3,847 reactions</span>
+        </div>
+        <span>312 comments · 891 reposts</span>
+      </div>
+      <div class="post-actions">
+        <button class="post-action-btn">👍 Like</button>
+        <button class="post-action-btn">💬 Comment</button>
+        <button class="post-action-btn">🔁 Repost</button>
+        <button class="post-action-btn">📤 Send</button>
+      </div>
+    </div>
+
+    <!-- POST 3 -->
+    <div class="card post">
+      <div class="post-header">
+        <div class="post-avatar" style="background:linear-gradient(135deg,#43e97b,#38f9d7);">SL</div>
+        <div class="post-meta">
+          <div class="post-author">Sophia Lee</div>
+          <div class="post-tagline">Staff Engineer @ Google · Open Source Advocate</div>
+          <div class="post-time">1d · 🌐</div>
+        </div>
+        <button class="post-follow-btn">+ Follow</button>
+      </div>
+      <div class="post-content">
+        After 10 years in tech, the most underrated skill I've seen separate great engineers from good ones isn't technical — it's <strong>communication.</strong><br><br>
+        Being able to explain a complex system to a non-technical stakeholder in under 2 minutes is a superpower that opens every door.<br><br>
+        What skill has surprised you the most in your career?<br><br>
+        <span class="hashtag">#SoftwareEngineering</span> <span class="hashtag">#CareerGrowth</span> <span class="hashtag">#TechCareers</span>
+      </div>
+      <div class="post-reactions">
+        <div style="display:flex;align-items:center;gap:4px;">
+          <div style="display:flex;">
+            <div class="reaction-icon r-like">👍</div>
+            <div class="reaction-icon r-love">❤️</div>
+          </div>
+          <span>8,219 reactions</span>
+        </div>
+        <span>543 comments · 1.2k reposts</span>
+      </div>
+      <div class="post-actions">
+        <button class="post-action-btn">👍 Like</button>
+        <button class="post-action-btn">💬 Comment</button>
+        <button class="post-action-btn">🔁 Repost</button>
+        <button class="post-action-btn">📤 Send</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT SIDEBAR -->
+  <div class="right-sidebar sidebar-sticky">
+
+    <!-- NEWS -->
+    <div class="card news-card">
+      <div class="card-header">LinkedIn News</div>
+      <div class="news-item">
+        <div class="news-dot"></div>
+        <div>
+          <div class="news-text">AI startups see record funding in Q1</div>
+          <div class="news-meta">3h ago · 8,412 readers</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-dot"></div>
+        <div>
+          <div class="news-text">Remote work hits 3-year high in tech sector</div>
+          <div class="news-meta">5h ago · 5,201 readers</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-dot"></div>
+        <div>
+          <div class="news-text">Why product managers are the new CEOs</div>
+          <div class="news-meta">7h ago · 12,089 readers</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-dot"></div>
+        <div>
+          <div class="news-text">Big Tech layoffs slow as hiring rebounds</div>
+          <div class="news-meta">10h ago · 4,788 readers</div>
+        </div>
+      </div>
+      <div class="news-item">
+        <div class="news-dot"></div>
+        <div>
+          <div class="news-text">Design systems: the new competitive moat</div>
+          <div class="news-meta">1d ago · 3,941 readers</div>
+        </div>
+      </div>
+      <div class="show-more">Show more <span>▾</span></div>
+    </div>
+
+    <!-- PEOPLE YOU MAY KNOW -->
+    <div class="card connections-card">
+      <div class="card-header">
+        <div class="connections-title">People you may know</div>
+        <div class="connections-link">See all</div>
+      </div>
+      <div class="connection-item">
+        <div class="conn-avatar" style="background:linear-gradient(135deg,#fa709a,#fee140);">PR</div>
+        <div class="conn-info">
+          <div class="conn-name">Priya Rajan</div>
+          <div class="conn-title">Design Lead @ Figma · 14 mutual connections</div>
+        </div>
+        <button class="btn-connect">Connect</button>
+      </div>
+      <div class="connection-item">
+        <div class="conn-avatar" style="background:linear-gradient(135deg,#a18cd1,#fbc2eb);">DW</div>
+        <div class="conn-info">
+          <div class="conn-name">David Wu</div>
+          <div class="conn-title">PM @ Notion · Stanford MBA</div>
+        </div>
+        <button class="btn-connect">Connect</button>
+      </div>
+      <div class="connection-item">
+        <div class="conn-avatar" style="background:linear-gradient(135deg,#fda085,#f6d365);">TN</div>
+        <div class="conn-info">
+          <div class="conn-name">Tanya Nair</div>
+          <div class="conn-title">Founder @ DesignOps Co</div>
+        </div>
+        <button class="btn-connect">Connect</button>
+      </div>
+    </div>
+
+    <!-- AD -->
+    <div class="card ads-card">
+      <div class="ad-card-inner">
+        <div class="ad-img">🚀</div>
+        <div class="ad-text">Grow your design career</div>
+        <div class="ad-sub">Unlock exclusive UX courses with LinkedIn Learning</div>
+        <button class="btn-ad">Try for free</button>
+      </div>
+      <div style="padding:4px 12px 10px;font-size:10px;color:var(--text-muted);text-align:right;">Ad · LinkedIn Learning</div>
+    </div>
+
+    <!-- FOOTER -->
+    <div style="padding:8px;font-size:11px;color:var(--text-muted);display:flex;flex-wrap:wrap;gap:6px;">
+      <span style="cursor:pointer;white-space:nowrap;">About</span>
+      <span style="cursor:pointer;white-space:nowrap;">Accessibility</span>
+      <span style="cursor:pointer;white-space:nowrap;">Help Center</span>
+      <span style="cursor:pointer;white-space:nowrap;">Privacy & Terms</span>
+      <span style="cursor:pointer;white-space:nowrap;">Ad Choices</span>
+      <span style="cursor:pointer;white-space:nowrap;">Advertising</span>
+      <span style="margin-top:4px;width:100%;color:var(--text-muted);">LinkedIn © 2026</span>
+    </div>
+  </div>
+
+</div>
+
+
+
+
+
+<script>
+  // Follow button toggle
+  document.querySelectorAll('.post-follow-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (btn.textContent.includes('+')) {
+        btn.textContent = '✓ Following';
+        btn.style.color = 'var(--green)';
+        btn.style.borderColor = 'var(--green)';
+      } else {
+        btn.textContent = '+ Follow';
+        btn.style.color = '';
+        btn.style.borderColor = '';
+      }
+    });
+  });
+
+  // Connect button toggle
+  document.querySelectorAll('.btn-connect').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.textContent = '✓ Pending';
+      btn.style.background = 'var(--li-blue-light)';
+      btn.style.color = 'var(--li-blue-dark)';
+      btn.disabled = true;
+    });
+  });
+
+  // Like button toggle
+  document.querySelectorAll('.post-action-btn').forEach(btn => {
+    if (btn.textContent.includes('Like')) {
+      btn.addEventListener('click', () => {
+        if (!btn.dataset.liked) {
+          btn.textContent = '👍 Liked';
+          btn.style.color = 'var(--li-blue)';
+          btn.dataset.liked = '1';
+        } else {
+          btn.textContent = '👍 Like';
+          btn.style.color = '';
+          delete btn.dataset.liked;
+        }
+      });
+    }
+  });
+</script>
+</body>
+</html>

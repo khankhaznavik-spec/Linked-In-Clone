@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <svg viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="4" fill="#0A66C2"/><path d="M7 13h4.5v14H7V13zm2.25-6.5a2.6 2.6 0 110 5.2 2.6 2.6 0 010-5.2zM14 13h4.3v1.9h.06C19 13.6 20.6 12.5 23 12.5c4.6 0 5.5 3 5.5 7V27H24V21c0-1.4 0-3.3-2-3.3s-2.3 1.5-2.3 3.2V27H14V13z" fill="white"/></svg>
+  </a>
+  <div class="nav-search">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    <input type="text" placeholder="Search"/>
+  </div>
+  <div class="nav-links">
+    <a href="#" class="nav-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 13v10h-6v-6h-6v6H3V13L12 3l9 10z"/></svg>Home</a>
+    <a href="#" class="nav-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>My Network</a>
+    <a href="#" class="nav-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 6h-3V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-9-2h2v2h-2V4zm9 15H4v-9h5v2h6v-2h5v9z"/></svg>Jobs</a>
+    <a href="#" class="nav-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>Messaging</a>
+    <a href="#" class="nav-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>Notifications</a>
+    <a href="#" class="nav-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>Me ▾</a>
+    <div class="nav-divider"></div>
+    <a href="#" class="nav-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2z"/></svg>For Business ▾</a>
+    <button class="btn-post-job">Post a job</button>
+  </div>
+</nav>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar" id="stickyBar">
+  <div class="sticky-avatar"><img src="../dashboardpage/my img.png" alt="" height="40px" width="80px"></div>
+  <div>
+    <div class="sticky-name">Mubashir Khan</div>
+    <div class="sticky-headline">Creative Graphic Designer | Specialized in High-End Photoshop | Learning Web and Mobile app Development at Saylani Mass IT T...</div>
+  </div>
+  <div class="sticky-actions">
+    <button class="btn-outline">Resources</button>
+    <button class="btn-outline">Add profile section</button>
+    <button class="btn-filled">Open to</button>
+  </div>
+</div>
+
+<!-- MAIN LAYOUT -->
+<div class="layout">
+  <div class="main-col">
+
+    <!-- PROFILE CARD -->
+    <div class="card">
+      <div class="banner">
+        <div class="banner-overlay"></div>
+        <button class="edit-banner">✏️</button>
+        <div class="profile-pic-wrap">
+          <div class="profile-pic">
+            MK
+            <div class="open-to-work-ring"></div>
+            <div class="otw-label">#OPENTOWORK</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-header">
+        <button class="edit-profile">✏️</button>
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:8px;">
+          <div>
+            <div class="profile-name">
+              Mubashir Khan
+              <span class="verify-badge">✔ Add verification badge</span>
+            </div>
+            <div class="profile-headline">Creative Graphic Designer | Specialized in High-End Photoshop | Learning Web and Mobile app Development at Saylani Mass IT Training (SMIT) @ Saylani Welfare 🚀</div>
+            <div class="profile-location">Karachi Division, Sindh, Pakistan · <a href="#">Contact info</a></div>
+            <div class="profile-connections">15 connections</div>
+          </div>
+          <div class="company-tag">
+            <div class="company-logo-sm">S</div>
+            <div>
+              <div style="font-size:11px;color:var(--muted);">SMIT</div>
+              <div style="font-size:13px;font-weight:600;">Saylani Mass I.T Training<br>(S.M.I.T)</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-actions">
+          <button class="btn-open-to">Open to</button>
+          <button class="btn-action">Add profile section</button>
+          <button class="btn-action">Enhance profile</button>
+          <button class="btn-action">Resources</button>
+        </div>
+
+        <div class="open-boxes">
+          <div class="open-box">
+            <button class="open-box-edit">✏️</button>
+            <h4>Open to work</h4>
+            <p>Graphic Designer and Frontend Web Developer ro...</p>
+            <a href="#">Show details</a>
+          </div>
+          <div class="open-box">
+            <button class="open-box-edit">✏️</button>
+            <h4>Open to volunteer for these causes</h4>
+            <p>Education</p>
+            <a href="#">Show details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ANALYTICS -->
+    <div class="card">
+      <div class="analytic-header">
+        <h3>Analytics</h3>
+        <span>👁 Private to you</span>
+      </div>
+      <div class="analytics-grid">
+        <div class="analytic-item">
+          <div style="display:flex;align-items:center;gap:6px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#333"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+            <span class="analytic-num">11 profile views</span>
+          </div>
+          <div class="analytic-sub">Discover who's viewed your profile.</div>
+        </div>
+        <div class="analytic-item">
+          <div style="display:flex;align-items:center;gap:6px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#333"><path d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></svg>
+            <span class="analytic-num">646 post impressions</span>
+          </div>
+          <div class="analytic-sub">Check out who's engaging with your posts.</div>
+          <div class="analytic-sub" style="color:var(--muted);">Past 7 days</div>
+        </div>
+        <div class="analytic-item">
+          <div style="display:flex;align-items:center;gap:6px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <span class="analytic-num">5 search appearances</span>
+          </div>
+          <div class="analytic-sub">See how often you appear in search results.</div>
+        </div>
+      </div>
+      <div class="show-all-analytics">Show all analytics →</div>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="card">
+      <div class="sec-header">
+        <span class="sec-title">About</span>
+        <div class="sec-actions"><button class="sec-btn">✏️</button></div>
+      </div>
+      <div class="card-inner">
+        <div class="about-text">
+          I am a passionate and dedicated Web & App Development student currently studying at Saylani Mass IT Training (SMIT). I enjoy turning ideas into practical digital solutions and continuously improve my skills by building real-world projects.
+          <br><br>
+          I have a strong foundation in JavaScript and regularly practice by developing logic-based programs, interactive web apps, and responsive UIs. <a href="#" style="color:var(--blue);font-weight:600;">...see more</a>
+        </div>
+        <div class="top-skills-box">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="font-size:20px;">💎</span>
+            <div>
+              <div style="font-size:14px;font-weight:700;">Top skills</div>
+              <span>HTML • CSS 3 • Bootstrap (Framework) • Adobe Illustrator</span>
+            </div>
+          </div>
+          <span>→</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="card">
+      <div class="sec-header">
+        <span class="sec-title">Services</span>
+        <div class="sec-actions"><button class="sec-btn">✏️</button></div>
+      </div>
+      <span class="services-tag">Graphic Design</span>
+      <div class="show-more-btn" style="margin-top:8px;">Show all services →</div>
+    </div>
+
+    <!-- ACTIVITY -->
+    <div class="card">
+      <div class="sec-header">
+        <span class="sec-title">Activity</span>
+        <div class="sec-actions">
+          <button class="btn-action" style="font-size:13px;padding:5px 12px;">Create a post</button>
+          <button class="sec-btn">✏️</button>
+        </div>
+      </div>
+      <div style="padding:4px 16px 0;font-size:13px;color:var(--blue);font-weight:600;cursor:pointer;">15 followers</div>
+      <div class="activity-tabs">
+        <span class="activity-tab active">Posts</span>
+        <span class="activity-tab">Videos</span>
+        <span class="activity-tab">Images</span>
+      </div>
+
+      <div class="post-item">
+        <div class="post-meta"><strong>Mubashir Khan</strong> posted this · 1d</div>
+        <div class="post-body">Hi everyone! I'm seeking a new role and would appreciate your support. If you hear of any opportunities or just want to catch up, please send me a message or comment below. I'd love to reconnect. <span class="post-hashtag">#OpenToWork...</span> <a href="#" style="color:var(--muted);">...show more</a></div>
+        <div class="post-card">
+          <div class="post-card-inner">
+            <div class="post-card-title">Mubashir is open to work</div>
+            <div class="post-card-sub">Looking for Graphic Designer and Frontend Web Developer roles</div>
+          </div>
+        </div>
+        <div class="post-reactions">
+          <span>🤝❤️ 2</span>
+          <span>1 repost</span>
+        </div>
+      </div>
+
+      <div class="post-item">
+        <div class="post-meta"><strong>Mubashir Khan</strong> posted this · 1d</div>
+        <div class="post-body">🚀 JavaScript Learning Journey – Profile UI Project<br><br>I'm currently learning JavaScript and improving my front-end development skills. As part of my p... <a href="#" style="color:var(--muted);">...show more</a></div>
+        <div class="post-card" style="display:flex;">
+          <div style="width:70px;height:56px;background:#1a1a2e;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#fff;padding:4px;text-align:center;">Creative<br>Designs</div>
+          <div class="post-card-inner" style="flex:1;">
+            <div class="post-card-title">Error! To Solution on TikTok</div>
+            <div class="post-card-sub">Graphic Designer Learning Web and app Development at Saylani Mass IT Training</div>
+          </div>
+        </div>
+        <div class="post-reactions"><span>👍 1</span><span></span></div>
+      </div>
+
+      <div class="show-more-btn">Show all posts →</div>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="card">
+      <div class="sec-header">
+        <span class="sec-title">Experience</span>
+        <div class="sec-actions"><button class="sec-btn">+</button><button class="sec-btn">✏️</button></div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-logo">🖥️</div>
+        <div class="exp-info">
+          <div class="exp-title">Frontend Web Developer</div>
+          <div class="exp-company">Freelance</div>
+          <div class="exp-date">Jun 2025 – Jun 2025 · 1 mo</div>
+          <div class="exp-date">Pakistan · On-site</div>
+          <div class="exp-skills">💎 HTML5, CSS 3 and +1 skill</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="card">
+      <div class="sec-header">
+        <span class="sec-title">Education</span>
+        <div class="sec-actions"><button class="sec-btn">+</button><button class="sec-btn">✏️</button></div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-logo" style="background:#e8f0fb;color:#0a66c2;font-weight:800;font-size:11px;">SMIT</div>
+        <div class="exp-info">
+          <div class="exp-title">Saylani Mass I.T Training (S.M.I.T)</div>
+          <div class="exp-company">Certified, Full-Stack Web-Developer</div>
+          <div class="exp-date">Dec 2025</div>
+          <div class="exp-skills">💎 Graphic Design and HTML</div>
+        </div>
+      </div>
+      <div class="exp-item" style="border-top:1px solid var(--border);">
+        <div class="exp-logo" style="background:#e8f0fb;font-size:18px;">🎓</div>
+        <div class="exp-info">
+          <div class="exp-title">Pakistan Shipowners' Government College</div>
+          <div class="exp-company">Intermediate, Computer Science</div>
+          <div class="exp-date">Jan 2026 – Nov 2028</div>
+          <div class="exp-date">Grade: A</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="card">
+      <div class="sec-header">
+        <span class="sec-title">Projects</span>
+        <div class="sec-actions"><button class="sec-btn">+</button><button class="sec-btn">✏️</button></div>
+      </div>
+      <div class="project-item">
+        <div class="project-title">Up Work clone</div>
+        <div class="project-date">Feb 2026 – Mar 2026</div>
+        <div style="font-size:12px;color:var(--sub);">Associated with Freelance</div>
+        <div class="project-desc">
+          🚀 Sharing My Latest Frontend Project!<br>
+          I'm excited to share that I have built an Upwork Clone Website as part of my web development learning journey... <a href="#" style="color:var(--muted);">...see more</a>
+        </div>
+        <div class="project-skills">💎 HTML, HTML5 and +1 skill</div>
+        <div class="project-media">
+          <div class="project-thumb">Creative<br>Designs</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="card">
+      <div class="sec-header">
+        <span class="sec-title">Skills</span>
+        <div class="sec-actions"><button class="sec-btn">+</button><button class="sec-btn">✏️</button></div>
+      </div>
+      <div class="skill-item">
+        <div class="skill-name">HTML</div>
+        <div class="skill-endorsement"><div class="skill-end-logo">🖥️</div><div class="skill-end-text">Frontend Web Developer (Freelance)</div></div>
+        <div class="skill-endorsement"><div class="skill-end-logo" style="background:#0a66c2;font-size:7px;font-weight:800;">S</div><div class="skill-end-text">Saylani Mass I.T Training (S.M.I.T)</div></div>
+        <div class="skill-endorsement"><div class="skill-end-logo" style="background:#333;">📁</div><div class="skill-end-text">Up Work clone</div></div>
+      </div>
+      <div class="skill-item" style="border-top:1px solid var(--border);">
+        <div class="skill-name">Adobe Illustrator</div>
+      </div>
+      <div class="show-more-btn">Show all 7 skills →</div>
+    </div>
+
+    <!-- INTERESTS -->
+    <div class="card">
+      <div class="sec-header">
+        <span class="sec-title">Interests</span>
+      </div>
+      <div class="interest-tabs">
+        <span class="interest-tab active">Companies</span>
+        <span class="interest-tab">Schools</span>
+      </div>
+      <div class="interests-grid">
+        <div class="interest-item">
+          <div class="interest-logo">🎓</div>
+          <div class="interest-info">
+            <div class="interest-name">Pakistan Shipowners' Government College</div>
+            <div class="interest-followers">2,851 followers</div>
+            <button class="btn-following">✔ Following</button>
+          </div>
+        </div>
+        <div class="interest-item">
+          <div class="interest-logo" style="background:#ff6b35;border-radius:50%;">🧩</div>
+          <div class="interest-info">
+            <div class="interest-name">Zip, a puzzle by LinkedIn</div>
+            <div class="interest-followers">33,522,007 followers</div>
+            <button class="btn-following">✔ Following</button>
+          </div>
+        </div>
+      </div>
+      <div class="show-more-btn">Show all companies →</div>
+    </div>
+
+  </div><!-- end main-col -->
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <!-- Profile Language -->
+    <div class="sidebar-card">
+      <div class="sidebar-row">
+        <div>
+          <div class="sidebar-row-title">Profile language</div>
+          <div class="sidebar-row-val">English</div>
+        </div>
+        <span class="sidebar-edit">✏️</span>
+      </div>
+      <div class="sidebar-row">
+        <div>
+          <div class="sidebar-row-title">Public profile & URL</div>
+          <div style="font-size:12px;color:var(--muted);">www.linkedin.com/in/mubashir-khan-a371683a7</div>
+        </div>
+        <span class="sidebar-edit">✏️</span>
+      </div>
+    </div>
+
+    <!-- LinkedIn Premium Promo -->
+    <div class="promo-card">
+      <div class="promo-header">
+        <div>
+          <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px;">
+            <svg width="55" height="14" viewBox="0 0 55 14"><rect width="14" height="14" rx="2" fill="#fff"/><path d="M3 5.5h2v7H3v-7zm1-3a1.2 1.2 0 110 2.4A1.2 1.2 0 014 2.5zM7 5.5h2v.9C9.4 5.8 10.2 5.2 11.5 5.2c2.1 0 2.5 1.4 2.5 3.2V12.5H12V9c0-.6 0-1.5-.9-1.5s-1 .7-1 1.5v3.5H7V5.5z" fill="#0A66C2"/><text x="17" y="11" fill="white" font-family="sans-serif" font-size="9" font-weight="500">LinkedIn</text></svg>
+          </div>
+          <div class="promo-title">Your job search <span>powered by<br>your network</span></div>
+        </div>
+      </div>
+      <button class="promo-btn">Explore jobs</button>
+      <img src="https://placehold.co/300x130/2d5a8e/ffffff?text=Your+Network+Can+Help" alt="LinkedIn Premium" class="promo-img" onerror="this.style.display='none'"/>
+    </div>
+
+    <!-- Who your viewers also viewed -->
+    <div class="sidebar-card">
+      <div style="padding:14px 16px 8px;font-size:15px;font-weight:700;">Who your viewers also viewed</div>
+      <div style="padding:0 16px 8px;font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;">👁 Private to you</div>
+
+      <div class="people-item">
+        <div class="people-avatar" style="background:linear-gradient(135deg,#e74c3c,#c0392b);">DB</div>
+        <div class="people-info">
+          <div class="people-name">Database Developer in the Technology,...</div>
+          <button class="btn-connect" style="border-color:var(--blue);color:var(--blue);">View</button>
+        </div>
+      </div>
+      <div class="people-item">
+        <div class="people-avatar" style="background:linear-gradient(135deg,#8e44ad,#6c3483);">SD</div>
+        <div class="people-info">
+          <div class="people-name">Software Developer in the Software...</div>
+          <button class="btn-connect" style="border-color:var(--blue);color:var(--blue);">View</button>
+        </div>
+      </div>
+      <div class="people-item">
+        <div class="people-avatar" style="background:linear-gradient(135deg,#27ae60,#1e8449);">IT</div>
+        <div class="people-info">
+          <div class="people-name">Someone in the IT Services and IT...</div>
+          <button class="btn-connect" style="border-color:var(--blue);color:var(--blue);">View</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- People you may know -->
+    <div class="sidebar-card">
+      <div style="padding:14px 16px 8px;font-size:15px;font-weight:700;">People you may know</div>
+      <div style="padding:0 16px 8px;font-size:12px;color:var(--muted);">From your school</div>
+
+      <div class="people-item">
+        <div class="people-avatar" style="background:linear-gradient(135deg,#2ecc71,#27ae60);">FA</div>
+        <div class="people-info">
+          <div class="people-name">Fasiha Ashraf</div>
+          <div class="people-title">--</div>
+          <button class="btn-connect">+ Connect</button>
+        </div>
+      </div>
+      <div class="people-item">
+        <div class="people-avatar" style="background:linear-gradient(135deg,#3498db,#2980b9);">AR</div>
+        <div class="people-info">
+          <div class="people-name">Abdul Rafay</div>
+          <div class="people-title">Studying Full Stack Development</div>
+          <button class="btn-connect">+ Connect</button>
+        </div>
+      </div>
+      <div class="people-item">
+        <div class="people-avatar" style="background:linear-gradient(135deg,#e67e22,#d35400);">HM</div>
+        <div class="people-info">
+          <div class="people-name">Hussain Memon</div>
+          <div class="people-title">Aspiring Web Developer from Sukkur | Learning at Saylani...</div>
+          <button class="btn-connect">+ Connect</button>
+        </div>
+      </div>
+      <div class="people-item">
+        <div class="people-avatar" style="background:linear-gradient(135deg,#9b59b6,#8e44ad);">LT</div>
+        <div class="people-info">
+          <div class="people-name">Laiba Tassadaq</div>
+          <div class="people-title">Python Programming Intern at Apexcify Technologies | AI &...</div>
+          <button class="btn-connect">+ Connect</button>
+        </div>
+      </div>
+      <div class="people-item">
+        <div class="people-avatar" style="background:linear-gradient(135deg,#1abc9c,#16a085);">MS</div>
+        <div class="people-info">
+          <div class="people-name">Muhammad Sameer</div>
+          <div class="people-title">Beginner Graphic Designer | Logos, Social Media Designs...</div>
+          <button class="btn-connect">+ Connect</button>
+        </div>
+      </div>
+      <div class="sidebar-show-all">Show all →</div>
+    </div>
+
+  </aside>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-links">
+    <div class="footer-col">
+      <a href="#">About</a>
+      <a href="#">Professional Community Policies</a>
+      <a href="#">Privacy & Terms ▾</a>
+      <a href="#">Sales Solutions</a>
+      <a href="#">Safety Center</a>
+    </div>
+    <div class="footer-col">
+      <a href="#">Accessibility</a>
+      <a href="#">Careers</a>
+      <a href="#">Ad Choices</a>
+      <a class="highlight" href="#">Mobile</a>
+    </div>
+    <div class="footer-col">
+      <a href="#">Talent Solutions</a>
+      <a href="#">Marketing Solutions</a>
+      <a href="#">Advertising</a>
+      <a href="#">Small Business</a>
+    </div>
+    <div class="footer-right">
+      <a href="#">❓ <span><strong>Questions?</strong><br>Visit our Help Center.</span></a>
+      <a href="#">⚙️ <span><strong>Manage your account and privacy</strong><br>Go to your Settings.</span></a>
+      <a href="#">🛡️ <span><strong>Recommendation transparency</strong><br>Learn about Recommended Content.</span></a>
+      <div style="margin-top:8px;">
+        <label style="font-size:12px;color:var(--muted);">Select Language</label>
+        <select style="display:block;margin-top:4px;border:1px solid var(--border);border-radius:4px;padding:5px 10px;font-family:inherit;font-size:13px;color:var(--text);background:#fff;">
+          <option>English (English)</option>
+        </select>
+      </div>
+    </div>
+  </div>
+  <div class="footer-copy">
+    <svg width="55" height="14" viewBox="0 0 55 14"><rect width="14" height="14" rx="2" fill="#0A66C2"/><path d="M3 5.5h2v7H3v-7zm1-3a1.2 1.2 0 110 2.4A1.2 1.2 0 014 2.5zM7 5.5h2v.9C9.4 5.8 10.2 5.2 11.5 5.2c2.1 0 2.5 1.4 2.5 3.2V12.5H12V9c0-.6 0-1.5-.9-1.5s-1 .7-1 1.5v3.5H7V5.5z" fill="white"/><text x="17" y="11" fill="#333" font-family="sans-serif" font-size="9" font-weight="500">LinkedIn</text></svg>
+    LinkedIn Corporation © 2026
+  </div>
+</footer>
+<script>
+// Sticky bar on scroll
+const stickyBar = document.getElementById('stickyBar');
+const profileCard = document.querySelector('.profile-header');
+window.addEventListener('scroll', () => {
+  const rect = profileCard.getBoundingClientRect();
+  if (rect.bottom < 52) { stickyBar.classList.add('show'); }
+  else { stickyBar.classList.remove('show'); }
+});
+
+// Activity tabs
+document.querySelectorAll('.activity-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.activity-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+  });
+});
+
+// Interest tabs
+document.querySelectorAll('.interest-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.interest-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+  });
+});
+
+// Connect buttons toggle
+document.querySelectorAll('.btn-connect').forEach(btn => {
+  btn.addEventListener('click', () => {
+    if (btn.textContent.includes('+')) {
+      btn.textContent = '✔ Connected';
+      btn.style.borderColor = 'var(--green)';
+      btn.style.color = 'var(--green)';
+    } else {
+      btn.textContent = '+ Connect';
+      btn.style.borderColor = '';
+      btn.style.color = '';
+    }
+  });
+});
+
+// Following buttons toggle
+document.querySelectorAll('.btn-following').forEach(btn => {
+  btn.addEventListener('click', () => {
+    if (btn.textContent.includes('Following')) {
+      btn.textContent = '+ Follow';
+      btn.style.borderColor = '';
+      btn.style.color = '';
+    } else {
+      btn.textContent = '✔ Following';
+      btn.style.borderColor = 'var(--green)';
+      btn.style.color = 'var(--green)';
+    }
+  });
+});
+</script>
+</body>
+</html>
